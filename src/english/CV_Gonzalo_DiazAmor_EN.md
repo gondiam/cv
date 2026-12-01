@@ -123,7 +123,7 @@ Data Scientist with 6 years across pharma, healthtech, and mobility, specialized
 ## Selected Projects
 
 
-**llm-judge-stats** | *Open-source Python package* | [github.com/gondiam/llm-judge-stats](https://github.com/gondiam/llm-judge-stats)
+**llm-judge-stats** | *Open-source Python package on PyPI* | [github.com/gondiam/llm-judge-stats](https://github.com/gondiam/llm-judge-stats)
 
 
 *   Statistics to check whether an LLM judge can be trusted: Cohen's/Fleiss' kappa, ICC, F1/MCC with bootstrap CIs, sample-size planning, and position-bias shuffling; tests validated against published values.

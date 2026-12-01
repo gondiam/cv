@@ -123,7 +123,7 @@ Data Scientist con 6 años en pharma, healthtech y movilidad, especializado en e
 ## Proyectos Destacados
 
 
-**llm-judge-stats** | *Paquete Python open source* | [github.com/gondiam/llm-judge-stats](https://github.com/gondiam/llm-judge-stats)
+**llm-judge-stats** | *Paquete Python open source en PyPI* | [github.com/gondiam/llm-judge-stats](https://github.com/gondiam/llm-judge-stats)
 
 
 *   Estadística para comprobar si un juez LLM es fiable: kappa de Cohen/Fleiss, ICC, F1/MCC con IC bootstrap, tamaño muestral y barajado contra el sesgo de posición; tests validados contra valores publicados.
