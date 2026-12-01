@@ -165,8 +165,8 @@ projects:
   - title: "llm-judge-stats"
     url: "https://github.com/gondiam/llm-judge-stats"
     tagline:
-      en: "Open-source Python package"
-      es: "Paquete Python open source"
+      en: "Open-source Python package on PyPI"
+      es: "Paquete Python open source en PyPI"
     highlights:
       en:
         - "Statistics to check whether an LLM judge can be trusted: Cohen's/Fleiss' kappa, ICC, F1/MCC with bootstrap CIs, sample-size planning, and position-bias shuffling; tests validated against published values."
