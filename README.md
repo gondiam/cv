@@ -13,6 +13,7 @@ The pipeline separates content data from layout and design, ensuring that as new
 - `src/CV_Gonzalo_DiazAmor.md`: Auto-generated Spanish Markdown output.
 - `src/english/CV_Gonzalo_DiazAmor_EN.md`: Auto-generated English Markdown output.
 - `output/`: Directory where the final PDF files are generated.
+- `src/variants/`: Auto-generated Markdown for each profile in the `variants` block of `cv_data.yaml` (same experience, different headline, summary, skill and project order, and hidden bullets). Their PDFs go to `output/CV_Gonzalo_DiazAmor_<id>_<EN|ES>.pdf`.
 
 ## Requirements
 
@@ -54,6 +55,31 @@ To generate both the Markdown updates and compile the new PDFs, simply execute t
 This command will:
 1. Run `build_cv.py` to rewrite the `.md` files based on the latest `cv_data.yaml`.
 2. Execute Pandoc to convert the newly built Markdown files into high-quality PDFs placed in the `output/` directory.
+
+## Adding a New CV Version
+
+Every version shares the same experience, projects, education and skills. A version only changes the headline, the summary, the order of skills and projects, and which bullets are hidden. To add one:
+
+1. Add a block at the end of the `variants` list in `src/cv_data.yaml`:
+
+```yaml
+variants:
+  - id: "MLEngineer"                 # used in the file names, no spaces
+    title:
+      en: "Machine Learning Engineer — ..."
+      es: "Machine Learning Engineer — ..."
+    profile:
+      en: "Summary in English."
+      es: "Resumen en español."
+    skills_order: [3, 2, 1, 0, 4, 5, 6, 7]   # optional: indexes of `skills`, each one exactly once
+    projects_order: ["sft-dpo-eval", "llm-judge-stats", "right-sizing-noninferiority"]   # optional: every project title once
+    hide:                                    # optional: bullets to hide, by job id and index (starting at 0)
+      aiengineer_beway: [3]
+```
+
+2. Run `./generate_pdf.sh` (or push to `main` and let GitHub Actions do it). It writes `src/variants/CV_Gonzalo_DiazAmor_<id>_<EN|ES>.md` and `output/CV_Gonzalo_DiazAmor_<id>_<EN|ES>.pdf`. The default CV keeps its file names.
+
+The build stops with an error if `skills_order` or `projects_order` skip or repeat an item, if `hide` names an unknown job, or if that job's `en` and `es` bullets are not parallel lists.
 
 ## Automated CI/CD (GitHub Actions)
 

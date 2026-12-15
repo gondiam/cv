@@ -259,3 +259,27 @@ footer:
   note:
     en: "References available upon request."
     es: "Referencias disponibles bajo petición."
+
+# Versiones del CV por perfil. Cada una cambia solo el titular, el resumen, el orden
+# de habilidades y proyectos, y oculta bullets por índice (empieza en 0).
+# Se generan en output/CV_Gonzalo_DiazAmor_<id>_<EN|ES>.pdf junto al CV por defecto.
+variants:
+  - id: "DataScience"
+    title:
+      en: "Senior Data Scientist — Statistics & Causal ML · Healthcare & Pharma"
+      es: "Senior Data Scientist — Estadística y ML Causal · Salud y Farma"
+    profile:
+      en: "Statistician and Data Scientist with 6 years across pharma, healthtech, and mobility, specialized in causal inference and applied statistics. Ran propensity-score analyses on real-world evidence from 20,000 patients for the EMA, worked on Double ML and Causal Forest screening of ~200 outcome drivers across ~100,000 patients, and built survival and funnel models on 10k+ customers. Works from pre-registered analysis plans with power analysis and bootstrap CIs, and brings the same rigor to LLM evaluation (llm-judge-stats, on PyPI)."
+      es: "Estadístico y Data Scientist con 6 años en pharma, healthtech y movilidad, especializado en inferencia causal y estadística aplicada. He hecho análisis con propensity score sobre evidencia de vida real de 20.000 pacientes para la EMA, he trabajado en el cribado de ~200 posibles impulsores de resultados clínicos en ~100.000 pacientes con Double ML y Causal Forest, y he construido modelos de supervivencia y de funnel sobre más de 10.000 clientes. Trabajo con planes de análisis preregistrados, análisis de potencia e IC bootstrap, y aplico el mismo rigor a la evaluación de LLMs (llm-judge-stats, en PyPI)."
+    skills_order: [2, 0, 5, 4, 3, 1, 6, 7]
+    projects_order: ["right-sizing-noninferiority", "llm-judge-stats", "sft-dpo-eval"]
+    hide:
+      aiengineer_beway: [3, 8]  # benchmark de 36 ejecuciones y web app React
+
+  - id: "LLMEval"
+    title:
+      en: "AI/ML Research Engineer — LLM Evaluation, RAG & Fine-tuning · Healthcare & Pharma"
+      es: "Ingeniero de Investigación en IA/ML — Evaluación de LLMs, RAG y Fine-tuning · Salud y Farma"
+    profile:
+      en: "AI/ML Research Engineer and statistician with 6 years across pharma, healthtech, and mobility, focused on proving whether LLM systems actually work. Designed LLM-as-a-Judge audits and a RAG pipeline with pre-registered evaluation, fine-tuned Qwen3 with SFT and DPO on PubMedQA, and tested cheaper models against larger ones as a non-inferiority trial on MedQA. Maintains llm-judge-stats, an open-source package on PyPI for judge reliability, and reports failed hypotheses alongside the wins, such as a hallucination rate cut from 57.5% to 14%, still short of the 5% target."
+      es: "Ingeniero de investigación en IA/ML y estadístico con 6 años en pharma, healthtech y movilidad, centrado en demostrar si un sistema con LLMs funciona de verdad. He diseñado jueces LLM y un pipeline RAG con evaluación preregistrada, he hecho fine-tuning de Qwen3 con SFT y DPO sobre PubMedQA y he comparado modelos baratos con otros mayores como un ensayo de no inferioridad sobre MedQA. Mantengo llm-judge-stats, un paquete open source en PyPI para medir la fiabilidad de jueces, y reporto las hipótesis fallidas junto a los aciertos, como una tasa de alucinación que bajó del 57,5% al 14%, aún lejos del objetivo del 5%."
