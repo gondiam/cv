@@ -13,7 +13,7 @@ Palencia, España (CET) · Remoto · Abierto a EOR o contractor
 Data Scientist con 6 años en pharma, healthtech y movilidad, especializado en evaluación de LLMs (LLM-as-a-Judge, RAG) y ML estadístico/causal (Double ML, Causal Forest, análisis de supervivencia). Despliegues en producción sobre AWS y GCP con FastAPI, Docker y Airflow, y programación clínica (CDISC) para submissions ante la EMA.
 
 
-## Experiencia Relevante
+## Experiencia
 
 
 ### Ingeniero de Investigación en IA/ML
@@ -23,7 +23,7 @@ Data Scientist con 6 años en pharma, healthtech y movilidad, especializado en e
 
 *   **LLM-as-a-Judge para auditoría de decisiones:** diseñé un juez que audita la consistencia narrativo-cuantitativa en análisis de decisión multicriterio (BOCR/AHP), mitigando el sesgo de posición con barajado por réplica y voto mayoritario de 5 réplicas.
 
-*   Logré un 91,7% de veredictos unánimes entre réplicas en 1.272 comparaciones, demostrando que el juez era lo bastante estable para usarlo a escala.
+*   Logré un 91,7% de veredictos unánimes entre réplicas en 1.272 comparaciones.
 
 *   Detecté contradicciones narrativo-cuantitativas en el 19% de las comparaciones y derivé solo esas a revisión humana dirigida, sustituyendo la revisión manual exhaustiva.
 

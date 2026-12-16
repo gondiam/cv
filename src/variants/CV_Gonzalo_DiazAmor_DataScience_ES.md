@@ -13,7 +13,7 @@ Palencia, España (CET) · Remoto · Abierto a EOR o contractor
 Estadístico y Data Scientist con 6 años en pharma, healthtech y movilidad, especializado en inferencia causal y estadística aplicada. He hecho análisis con propensity score sobre evidencia de vida real de 20.000 pacientes para la EMA, he trabajado en el cribado de ~200 posibles impulsores de resultados clínicos en ~100.000 pacientes con Double ML y Causal Forest, y he construido modelos de supervivencia y de funnel sobre más de 10.000 clientes. Trabajo con planes de análisis preregistrados, análisis de potencia e IC bootstrap, y aplico el mismo rigor a la evaluación de LLMs (llm-judge-stats, en PyPI).
 
 
-## Experiencia Relevante
+## Experiencia
 
 
 ### Ingeniero de Investigación en IA/ML
@@ -23,7 +23,7 @@ Estadístico y Data Scientist con 6 años en pharma, healthtech y movilidad, esp
 
 *   **LLM-as-a-Judge para auditoría de decisiones:** diseñé un juez que audita la consistencia narrativo-cuantitativa en análisis de decisión multicriterio (BOCR/AHP), mitigando el sesgo de posición con barajado por réplica y voto mayoritario de 5 réplicas.
 
-*   Logré un 91,7% de veredictos unánimes entre réplicas en 1.272 comparaciones, demostrando que el juez era lo bastante estable para usarlo a escala.
+*   Logré un 91,7% de veredictos unánimes entre réplicas en 1.272 comparaciones.
 
 *   Detecté contradicciones narrativo-cuantitativas en el 19% de las comparaciones y derivé solo esas a revisión humana dirigida, sustituyendo la revisión manual exhaustiva.
 

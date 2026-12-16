@@ -13,7 +13,7 @@ Palencia, España (CET) · Remoto · Abierto a EOR o contractor
 Ingeniero de investigación en IA/ML y estadístico con 6 años en pharma, healthtech y movilidad, centrado en demostrar si un sistema con LLMs funciona de verdad. He diseñado jueces LLM y un pipeline RAG con evaluación preregistrada, he hecho fine-tuning de Qwen3 con SFT y DPO sobre PubMedQA y he comparado modelos baratos con otros mayores como un ensayo de no inferioridad sobre MedQA. Mantengo llm-judge-stats, un paquete open source en PyPI para medir la fiabilidad de jueces, y reporto las hipótesis fallidas junto a los aciertos, como una tasa de alucinación que bajó del 57,5% al 14%, aún lejos del objetivo del 5%.
 
 
-## Experiencia Relevante
+## Experiencia
 
 
 ### Ingeniero de Investigación en IA/ML
@@ -23,7 +23,7 @@ Ingeniero de investigación en IA/ML y estadístico con 6 años en pharma, healt
 
 *   **LLM-as-a-Judge para auditoría de decisiones:** diseñé un juez que audita la consistencia narrativo-cuantitativa en análisis de decisión multicriterio (BOCR/AHP), mitigando el sesgo de posición con barajado por réplica y voto mayoritario de 5 réplicas.
 
-*   Logré un 91,7% de veredictos unánimes entre réplicas en 1.272 comparaciones, demostrando que el juez era lo bastante estable para usarlo a escala.
+*   Logré un 91,7% de veredictos unánimes entre réplicas en 1.272 comparaciones.
 
 *   Detecté contradicciones narrativo-cuantitativas en el 19% de las comparaciones y derivé solo esas a revisión humana dirigida, sustituyendo la revisión manual exhaustiva.
 

@@ -22,8 +22,8 @@ headers:
     en: "Professional Summary"
     es: "Resumen Profesional"
   experience:
-    en: "Relevant Experience"
-    es: "Experiencia Relevante"
+    en: "Experience"
+    es: "Experiencia"
   education:
     en: "Education"
     es: "Educación"
@@ -52,7 +52,7 @@ experience:
     highlights:
       en:
         - "**LLM-as-a-Judge for decision audits:** designed a judge that audits narrative–quantitative consistency in multi-criteria decision analyses (BOCR/AHP), mitigating position bias with per-replica shuffling and 5-replica majority voting."
-        - "Reached 91.7% unanimous verdicts across replicas over 1,272 comparisons, showing the judge was stable enough to trust at scale."
+        - "Reached 91.7% unanimous verdicts across replicas over 1,272 comparisons."
         - "Flagged 19% of comparisons as narrative–quantitative contradictions and routed only those to targeted human review, replacing exhaustive manual checks."
         - "Benchmarked 36 runs across 2 models (GPT-4o, GPT-5.2) and 3 temperatures, refining the prompt over 5 human-reviewed iterations."
         - "Co-authored the chapter on this system, *Choice Engine: An LLM and AHP-Powered Behavioral Science Tool* (Behavioral Economics Guide 2026), leading its preregistered evaluation and LLM judge: 17 of 18 confirmatory tests significant replicating Spence and Kahneman & Tversky."
@@ -62,7 +62,7 @@ experience:
         - "Shipped a React/TypeScript + FastAPI web app with live SSE progress for non-technical analysts, Dockerized, with pytest and CI (mypy, flake8)."
       es:
         - "**LLM-as-a-Judge para auditoría de decisiones:** diseñé un juez que audita la consistencia narrativo-cuantitativa en análisis de decisión multicriterio (BOCR/AHP), mitigando el sesgo de posición con barajado por réplica y voto mayoritario de 5 réplicas."
-        - "Logré un 91,7% de veredictos unánimes entre réplicas en 1.272 comparaciones, demostrando que el juez era lo bastante estable para usarlo a escala."
+        - "Logré un 91,7% de veredictos unánimes entre réplicas en 1.272 comparaciones."
         - "Detecté contradicciones narrativo-cuantitativas en el 19% de las comparaciones y derivé solo esas a revisión humana dirigida, sustituyendo la revisión manual exhaustiva."
         - "Comparé 36 ejecuciones con 2 modelos (GPT-4o, GPT-5.2) y 3 temperaturas, refinando el prompt en 5 iteraciones con revisión humana."
         - "Coautor del capítulo sobre este sistema, *Choice Engine: An LLM and AHP-Powered Behavioral Science Tool* (Behavioral Economics Guide 2026), responsable de la evaluación preregistrada y del juez LLM: 17 de 18 tests confirmatorios significativos al replicar a Spence y a Kahneman y Tversky."
