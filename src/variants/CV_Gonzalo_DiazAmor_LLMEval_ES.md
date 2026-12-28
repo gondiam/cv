@@ -71,7 +71,7 @@ Ingeniero de investigación en IA/ML y estadístico con 6 años en pharma, healt
 *Tech stack:* R, Python, Quarto, AWS (S3, Athena, Redshift), PostgreSQL, Git.
 
 
-### Especialista en Data Science
+### Data Scientist
 **Minsait** | *Nov 2023 - Jun 2025* | Remoto
 
 

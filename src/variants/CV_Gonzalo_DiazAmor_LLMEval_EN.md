@@ -71,7 +71,7 @@ AI/ML Research Engineer and statistician with 6 years across pharma, healthtech,
 *Tech stack:* R, Python, Quarto, AWS (S3, Athena, Redshift), PostgreSQL, Git.
 
 
-### Data Science Specialist
+### Data Scientist
 **Minsait** | *Nov 2023 - Jun 2025* | Remote
 
 

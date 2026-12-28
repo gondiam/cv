@@ -71,7 +71,7 @@ Data Scientist con 6 años en pharma, healthtech y movilidad, especializado en e
 *Tech stack:* R, Python, Quarto, AWS (S3, Athena, Redshift), PostgreSQL, Git.
 
 
-### Especialista en Data Science
+### Data Scientist
 **Minsait** | *Nov 2023 - Jun 2025* | Remoto
 
 
